@@ -1,0 +1,419 @@
+country_code,country,time_zone,gmt_offset_jan,dst_offset_jul,raw_offset
+CI,Ivory Coast,Africa/Abidjan,0.0,0.0,0.0
+GH,Ghana,Africa/Accra,0.0,0.0,0.0
+ET,Ethiopia,Africa/Addis_Ababa,3.0,3.0,3.0
+DZ,Algeria,Africa/Algiers,1.0,1.0,1.0
+ER,Eritrea,Africa/Asmara,3.0,3.0,3.0
+ML,Mali,Africa/Bamako,0.0,0.0,0.0
+CF,Central African Republic,Africa/Bangui,1.0,1.0,1.0
+GM,Gambia,Africa/Banjul,0.0,0.0,0.0
+GW,Guinea-Bissau,Africa/Bissau,0.0,0.0,0.0
+MW,Malawi,Africa/Blantyre,2.0,2.0,2.0
+CG,Republic of the Congo,Africa/Brazzaville,1.0,1.0,1.0
+BI,Burundi,Africa/Bujumbura,2.0,2.0,2.0
+EG,Egypt,Africa/Cairo,2.0,3.0,2.0
+MA,Morocco,Africa/Casablanca,1.0,1.0,0.0
+ES,Spain,Africa/Ceuta,1.0,2.0,1.0
+GN,Guinea,Africa/Conakry,0.0,0.0,0.0
+SN,Senegal,Africa/Dakar,0.0,0.0,0.0
+TZ,Tanzania,Africa/Dar_es_Salaam,3.0,3.0,3.0
+DJ,Djibouti,Africa/Djibouti,3.0,3.0,3.0
+CM,Cameroon,Africa/Douala,1.0,1.0,1.0
+EH,Western Sahara,Africa/El_Aaiun,1.0,1.0,0.0
+SL,Sierra Leone,Africa/Freetown,0.0,0.0,0.0
+BW,Botswana,Africa/Gaborone,2.0,2.0,2.0
+ZW,Zimbabwe,Africa/Harare,2.0,2.0,2.0
+ZA,South Africa,Africa/Johannesburg,2.0,2.0,2.0
+SS,South Sudan,Africa/Juba,2.0,2.0,2.0
+UG,Uganda,Africa/Kampala,3.0,3.0,3.0
+SD,Sudan,Africa/Khartoum,2.0,2.0,2.0
+RW,Rwanda,Africa/Kigali,2.0,2.0,2.0
+CD,Democratic Republic of the Congo,Africa/Kinshasa,1.0,1.0,1.0
+NG,Nigeria,Africa/Lagos,1.0,1.0,1.0
+GA,Gabon,Africa/Libreville,1.0,1.0,1.0
+TG,Togo,Africa/Lome,0.0,0.0,0.0
+AO,Angola,Africa/Luanda,1.0,1.0,1.0
+CD,Democratic Republic of the Congo,Africa/Lubumbashi,2.0,2.0,2.0
+ZM,Zambia,Africa/Lusaka,2.0,2.0,2.0
+GQ,Equatorial Guinea,Africa/Malabo,1.0,1.0,1.0
+MZ,Mozambique,Africa/Maputo,2.0,2.0,2.0
+LS,Lesotho,Africa/Maseru,2.0,2.0,2.0
+SZ,Eswatini,Africa/Mbabane,2.0,2.0,2.0
+SO,Somalia,Africa/Mogadishu,3.0,3.0,3.0
+LR,Liberia,Africa/Monrovia,0.0,0.0,0.0
+KE,Kenya,Africa/Nairobi,3.0,3.0,3.0
+TD,Chad,Africa/Ndjamena,1.0,1.0,1.0
+NE,Niger,Africa/Niamey,1.0,1.0,1.0
+MR,Mauritania,Africa/Nouakchott,0.0,0.0,0.0
+BF,Burkina Faso,Africa/Ouagadougou,0.0,0.0,0.0
+BJ,Benin,Africa/Porto-Novo,1.0,1.0,1.0
+ST,Sao Tome and Principe,Africa/Sao_Tome,0.0,0.0,0.0
+LY,Libya,Africa/Tripoli,2.0,2.0,2.0
+TN,Tunisia,Africa/Tunis,1.0,1.0,1.0
+NA,Namibia,Africa/Windhoek,2.0,2.0,1.0
+US,United States,America/Adak,-10.0,-9.0,-10.0
+US,United States,America/Anchorage,-9.0,-8.0,-9.0
+AI,Anguilla,America/Anguilla,-4.0,-4.0,-4.0
+AG,Antigua and Barbuda,America/Antigua,-4.0,-4.0,-4.0
+BR,Brazil,America/Araguaina,-3.0,-3.0,-3.0
+AR,Argentina,America/Argentina/Buenos_Aires,-3.0,-3.0,-3.0
+AR,Argentina,America/Argentina/Catamarca,-3.0,-3.0,-3.0
+AR,Argentina,America/Argentina/Cordoba,-3.0,-3.0,-3.0
+AR,Argentina,America/Argentina/Jujuy,-3.0,-3.0,-3.0
+AR,Argentina,America/Argentina/La_Rioja,-3.0,-3.0,-3.0
+AR,Argentina,America/Argentina/Mendoza,-3.0,-3.0,-3.0
+AR,Argentina,America/Argentina/Rio_Gallegos,-3.0,-3.0,-3.0
+AR,Argentina,America/Argentina/Salta,-3.0,-3.0,-3.0
+AR,Argentina,America/Argentina/San_Juan,-3.0,-3.0,-3.0
+AR,Argentina,America/Argentina/San_Luis,-3.0,-3.0,-3.0
+AR,Argentina,America/Argentina/Tucuman,-3.0,-3.0,-3.0
+AR,Argentina,America/Argentina/Ushuaia,-3.0,-3.0,-3.0
+AW,Aruba,America/Aruba,-4.0,-4.0,-4.0
+PY,Paraguay,America/Asuncion,-3.0,-3.0,-3.0
+CA,Canada,America/Atikokan,-5.0,-5.0,-5.0
+BR,Brazil,America/Bahia,-3.0,-3.0,-3.0
+MX,Mexico,America/Bahia_Banderas,-6.0,-6.0,-6.0
+BB,Barbados,America/Barbados,-4.0,-4.0,-4.0
+BR,Brazil,America/Belem,-3.0,-3.0,-3.0
+BZ,Belize,America/Belize,-6.0,-6.0,-6.0
+CA,Canada,America/Blanc-Sablon,-4.0,-4.0,-4.0
+BR,Brazil,America/Boa_Vista,-4.0,-4.0,-4.0
+CO,Colombia,America/Bogota,-5.0,-5.0,-5.0
+US,United States,America/Boise,-7.0,-6.0,-7.0
+CA,Canada,America/Cambridge_Bay,-7.0,-6.0,-7.0
+BR,Brazil,America/Campo_Grande,-4.0,-4.0,-4.0
+MX,Mexico,America/Cancun,-5.0,-5.0,-5.0
+VE,Venezuela,America/Caracas,-4.0,-4.0,-4.0
+GF,French Guiana,America/Cayenne,-3.0,-3.0,-3.0
+KY,Cayman Islands,America/Cayman,-5.0,-5.0,-5.0
+US,United States,America/Chicago,-6.0,-5.0,-6.0
+MX,Mexico,America/Chihuahua,-6.0,-6.0,-6.0
+MX,Mexico,America/Ciudad_Juarez,-7.0,-6.0,-7.0
+CR,Costa Rica,America/Costa_Rica,-6.0,-6.0,-6.0
+CL,Chile,America/Coyhaique,-3.0,-3.0,-3.0
+CA,Canada,America/Creston,-7.0,-7.0,-7.0
+BR,Brazil,America/Cuiaba,-4.0,-4.0,-4.0
+CW,Curacao,America/Curacao,-4.0,-4.0,-4.0
+GL,Greenland,America/Danmarkshavn,0.0,0.0,0.0
+CA,Canada,America/Dawson,-7.0,-7.0,-7.0
+CA,Canada,America/Dawson_Creek,-7.0,-7.0,-7.0
+US,United States,America/Denver,-7.0,-6.0,-7.0
+US,United States,America/Detroit,-5.0,-4.0,-5.0
+DM,Dominica,America/Dominica,-4.0,-4.0,-4.0
+CA,Canada,America/Edmonton,-7.0,-6.0,-6.0
+BR,Brazil,America/Eirunepe,-5.0,-5.0,-5.0
+SV,El Salvador,America/El_Salvador,-6.0,-6.0,-6.0
+CA,Canada,America/Fort_Nelson,-7.0,-7.0,-7.0
+BR,Brazil,America/Fortaleza,-3.0,-3.0,-3.0
+CA,Canada,America/Glace_Bay,-4.0,-3.0,-4.0
+CA,Canada,America/Goose_Bay,-4.0,-3.0,-4.0
+TC,Turks and Caicos Islands,America/Grand_Turk,-5.0,-4.0,-5.0
+GD,Grenada,America/Grenada,-4.0,-4.0,-4.0
+GP,Guadeloupe,America/Guadeloupe,-4.0,-4.0,-4.0
+GT,Guatemala,America/Guatemala,-6.0,-6.0,-6.0
+EC,Ecuador,America/Guayaquil,-5.0,-5.0,-5.0
+GY,Guyana,America/Guyana,-4.0,-4.0,-4.0
+CA,Canada,America/Halifax,-4.0,-3.0,-4.0
+CU,Cuba,America/Havana,-5.0,-4.0,-5.0
+MX,Mexico,America/Hermosillo,-7.0,-7.0,-7.0
+US,United States,America/Indiana/Indianapolis,-5.0,-4.0,-5.0
+US,United States,America/Indiana/Knox,-6.0,-5.0,-6.0
+US,United States,America/Indiana/Marengo,-5.0,-4.0,-5.0
+US,United States,America/Indiana/Petersburg,-5.0,-4.0,-5.0
+US,United States,America/Indiana/Tell_City,-6.0,-5.0,-6.0
+US,United States,America/Indiana/Vevay,-5.0,-4.0,-5.0
+US,United States,America/Indiana/Vincennes,-5.0,-4.0,-5.0
+US,United States,America/Indiana/Winamac,-5.0,-4.0,-5.0
+CA,Canada,America/Inuvik,-7.0,-6.0,-6.0
+CA,Canada,America/Iqaluit,-5.0,-4.0,-5.0
+JM,Jamaica,America/Jamaica,-5.0,-5.0,-5.0
+US,United States,America/Juneau,-9.0,-8.0,-9.0
+US,United States,America/Kentucky/Louisville,-5.0,-4.0,-5.0
+US,United States,America/Kentucky/Monticello,-5.0,-4.0,-5.0
+BQ,"Bonaire, Saint Eustatius and Saba",America/Kralendijk,-4.0,-4.0,-4.0
+BO,Bolivia,America/La_Paz,-4.0,-4.0,-4.0
+PE,Peru,America/Lima,-5.0,-5.0,-5.0
+US,United States,America/Los_Angeles,-8.0,-7.0,-8.0
+SX,Sint Maarten,America/Lower_Princes,-4.0,-4.0,-4.0
+BR,Brazil,America/Maceio,-3.0,-3.0,-3.0
+NI,Nicaragua,America/Managua,-6.0,-6.0,-6.0
+BR,Brazil,America/Manaus,-4.0,-4.0,-4.0
+MF,Saint Martin,America/Marigot,-4.0,-4.0,-4.0
+MQ,Martinique,America/Martinique,-4.0,-4.0,-4.0
+MX,Mexico,America/Matamoros,-6.0,-5.0,-6.0
+MX,Mexico,America/Mazatlan,-7.0,-7.0,-7.0
+US,United States,America/Menominee,-6.0,-5.0,-6.0
+MX,Mexico,America/Merida,-6.0,-6.0,-6.0
+US,United States,America/Metlakatla,-9.0,-8.0,-9.0
+MX,Mexico,America/Mexico_City,-6.0,-6.0,-6.0
+PM,Saint Pierre and Miquelon,America/Miquelon,-3.0,-2.0,-3.0
+CA,Canada,America/Moncton,-4.0,-3.0,-4.0
+MX,Mexico,America/Monterrey,-6.0,-6.0,-6.0
+UY,Uruguay,America/Montevideo,-3.0,-3.0,-3.0
+MS,Montserrat,America/Montserrat,-4.0,-4.0,-4.0
+BS,Bahamas,America/Nassau,-5.0,-4.0,-5.0
+US,United States,America/New_York,-5.0,-4.0,-5.0
+US,United States,America/Nome,-9.0,-8.0,-9.0
+BR,Brazil,America/Noronha,-2.0,-2.0,-2.0
+US,United States,America/North_Dakota/Beulah,-6.0,-5.0,-6.0
+US,United States,America/North_Dakota/Center,-6.0,-5.0,-6.0
+US,United States,America/North_Dakota/New_Salem,-6.0,-5.0,-6.0
+GL,Greenland,America/Nuuk,-2.0,-1.0,-2.0
+MX,Mexico,America/Ojinaga,-6.0,-5.0,-6.0
+PA,Panama,America/Panama,-5.0,-5.0,-5.0
+SR,Suriname,America/Paramaribo,-3.0,-3.0,-3.0
+US,United States,America/Phoenix,-7.0,-7.0,-7.0
+HT,Haiti,America/Port-au-Prince,-5.0,-4.0,-5.0
+TT,Trinidad and Tobago,America/Port_of_Spain,-4.0,-4.0,-4.0
+BR,Brazil,America/Porto_Velho,-4.0,-4.0,-4.0
+PR,Puerto Rico,America/Puerto_Rico,-4.0,-4.0,-4.0
+CL,Chile,America/Punta_Arenas,-3.0,-3.0,-3.0
+CA,Canada,America/Rankin_Inlet,-6.0,-5.0,-6.0
+BR,Brazil,America/Recife,-3.0,-3.0,-3.0
+CA,Canada,America/Regina,-6.0,-6.0,-6.0
+CA,Canada,America/Resolute,-6.0,-5.0,-6.0
+BR,Brazil,America/Rio_Branco,-5.0,-5.0,-5.0
+BR,Brazil,America/Santarem,-3.0,-3.0,-3.0
+CL,Chile,America/Santiago,-3.0,-4.0,-4.0
+DO,Dominican Republic,America/Santo_Domingo,-4.0,-4.0,-4.0
+BR,Brazil,America/Sao_Paulo,-3.0,-3.0,-3.0
+GL,Greenland,America/Scoresbysund,-2.0,-1.0,-2.0
+US,United States,America/Sitka,-9.0,-8.0,-9.0
+BL,Saint Barthelemy,America/St_Barthelemy,-4.0,-4.0,-4.0
+CA,Canada,America/St_Johns,-3.5,-2.5,-3.5
+KN,Saint Kitts and Nevis,America/St_Kitts,-4.0,-4.0,-4.0
+LC,Saint Lucia,America/St_Lucia,-4.0,-4.0,-4.0
+VI,U.S. Virgin Islands,America/St_Thomas,-4.0,-4.0,-4.0
+VC,Saint Vincent and the Grenadines,America/St_Vincent,-4.0,-4.0,-4.0
+CA,Canada,America/Swift_Current,-6.0,-6.0,-6.0
+HN,Honduras,America/Tegucigalpa,-6.0,-6.0,-6.0
+GL,Greenland,America/Thule,-4.0,-3.0,-4.0
+MX,Mexico,America/Tijuana,-8.0,-7.0,-8.0
+CA,Canada,America/Toronto,-5.0,-4.0,-5.0
+VG,British Virgin Islands,America/Tortola,-4.0,-4.0,-4.0
+CA,Canada,America/Vancouver,-8.0,-7.0,-7.0
+CA,Canada,America/Whitehorse,-7.0,-7.0,-7.0
+CA,Canada,America/Winnipeg,-6.0,-5.0,-5.0
+US,United States,America/Yakutat,-9.0,-8.0,-9.0
+AQ,Antarctica,Antarctica/Casey,8.0,8.0,8.0
+AQ,Antarctica,Antarctica/Davis,7.0,7.0,7.0
+AQ,Antarctica,Antarctica/DumontDUrville,10.0,10.0,10.0
+AU,Australia,Antarctica/Macquarie,11.0,10.0,10.0
+AQ,Antarctica,Antarctica/Mawson,5.0,5.0,5.0
+AQ,Antarctica,Antarctica/McMurdo,13.0,12.0,12.0
+AQ,Antarctica,Antarctica/Palmer,-3.0,-3.0,-3.0
+AQ,Antarctica,Antarctica/Rothera,-3.0,-3.0,-3.0
+AQ,Antarctica,Antarctica/Syowa,3.0,3.0,3.0
+AQ,Antarctica,Antarctica/Troll,0.0,2.0,0.0
+AQ,Antarctica,Antarctica/Vostok,5.0,5.0,5.0
+SJ,Svalbard and Jan Mayen,Arctic/Longyearbyen,1.0,2.0,1.0
+YE,Yemen,Asia/Aden,3.0,3.0,3.0
+KZ,Kazakhstan,Asia/Almaty,5.0,5.0,5.0
+JO,Jordan,Asia/Amman,3.0,3.0,3.0
+RU,Russia,Asia/Anadyr,12.0,12.0,12.0
+KZ,Kazakhstan,Asia/Aqtau,5.0,5.0,5.0
+KZ,Kazakhstan,Asia/Aqtobe,5.0,5.0,5.0
+TM,Turkmenistan,Asia/Ashgabat,5.0,5.0,5.0
+KZ,Kazakhstan,Asia/Atyrau,5.0,5.0,5.0
+IQ,Iraq,Asia/Baghdad,3.0,3.0,3.0
+BH,Bahrain,Asia/Bahrain,3.0,3.0,3.0
+AZ,Azerbaijan,Asia/Baku,4.0,4.0,4.0
+TH,Thailand,Asia/Bangkok,7.0,7.0,7.0
+RU,Russia,Asia/Barnaul,7.0,7.0,7.0
+LB,Lebanon,Asia/Beirut,2.0,3.0,2.0
+KG,Kyrgyzstan,Asia/Bishkek,6.0,6.0,6.0
+BN,Brunei,Asia/Brunei,8.0,8.0,8.0
+RU,Russia,Asia/Chita,9.0,9.0,9.0
+LK,Sri Lanka,Asia/Colombo,5.5,5.5,5.5
+SY,Syria,Asia/Damascus,3.0,3.0,3.0
+BD,Bangladesh,Asia/Dhaka,6.0,6.0,6.0
+TL,Timor Leste,Asia/Dili,9.0,9.0,9.0
+AE,United Arab Emirates,Asia/Dubai,4.0,4.0,4.0
+TJ,Tajikistan,Asia/Dushanbe,5.0,5.0,5.0
+CY,Cyprus,Asia/Famagusta,2.0,3.0,2.0
+PS,Palestinian Territory,Asia/Gaza,2.0,3.0,2.0
+PS,Palestinian Territory,Asia/Hebron,2.0,3.0,2.0
+VN,Vietnam,Asia/Ho_Chi_Minh,7.0,7.0,7.0
+HK,Hong Kong,Asia/Hong_Kong,8.0,8.0,8.0
+MN,Mongolia,Asia/Hovd,7.0,7.0,7.0
+RU,Russia,Asia/Irkutsk,8.0,8.0,8.0
+ID,Indonesia,Asia/Jakarta,7.0,7.0,7.0
+ID,Indonesia,Asia/Jayapura,9.0,9.0,9.0
+IL,Israel,Asia/Jerusalem,2.0,3.0,2.0
+AF,Afghanistan,Asia/Kabul,4.5,4.5,4.5
+RU,Russia,Asia/Kamchatka,12.0,12.0,12.0
+PK,Pakistan,Asia/Karachi,5.0,5.0,5.0
+NP,Nepal,Asia/Kathmandu,5.75,5.75,5.75
+RU,Russia,Asia/Khandyga,9.0,9.0,9.0
+IN,India,Asia/Kolkata,5.5,5.5,5.5
+RU,Russia,Asia/Krasnoyarsk,7.0,7.0,7.0
+MY,Malaysia,Asia/Kuala_Lumpur,8.0,8.0,8.0
+MY,Malaysia,Asia/Kuching,8.0,8.0,8.0
+KW,Kuwait,Asia/Kuwait,3.0,3.0,3.0
+MO,Macao,Asia/Macau,8.0,8.0,8.0
+RU,Russia,Asia/Magadan,11.0,11.0,11.0
+ID,Indonesia,Asia/Makassar,8.0,8.0,8.0
+PH,Philippines,Asia/Manila,8.0,8.0,8.0
+OM,Oman,Asia/Muscat,4.0,4.0,4.0
+CY,Cyprus,Asia/Nicosia,2.0,3.0,2.0
+RU,Russia,Asia/Novokuznetsk,7.0,7.0,7.0
+RU,Russia,Asia/Novosibirsk,7.0,7.0,7.0
+RU,Russia,Asia/Omsk,6.0,6.0,6.0
+KZ,Kazakhstan,Asia/Oral,5.0,5.0,5.0
+KH,Cambodia,Asia/Phnom_Penh,7.0,7.0,7.0
+ID,Indonesia,Asia/Pontianak,7.0,7.0,7.0
+KP,North Korea,Asia/Pyongyang,9.0,9.0,9.0
+QA,Qatar,Asia/Qatar,3.0,3.0,3.0
+KZ,Kazakhstan,Asia/Qostanay,5.0,5.0,5.0
+KZ,Kazakhstan,Asia/Qyzylorda,5.0,5.0,5.0
+SA,Saudi Arabia,Asia/Riyadh,3.0,3.0,3.0
+RU,Russia,Asia/Sakhalin,11.0,11.0,11.0
+UZ,Uzbekistan,Asia/Samarkand,5.0,5.0,5.0
+KR,South Korea,Asia/Seoul,9.0,9.0,9.0
+CN,China,Asia/Shanghai,8.0,8.0,8.0
+SG,Singapore,Asia/Singapore,8.0,8.0,8.0
+RU,Russia,Asia/Srednekolymsk,11.0,11.0,11.0
+TW,Taiwan,Asia/Taipei,8.0,8.0,8.0
+UZ,Uzbekistan,Asia/Tashkent,5.0,5.0,5.0
+GE,Georgia,Asia/Tbilisi,4.0,4.0,4.0
+IR,Iran,Asia/Tehran,3.5,3.5,3.5
+BT,Bhutan,Asia/Thimphu,6.0,6.0,6.0
+JP,Japan,Asia/Tokyo,9.0,9.0,9.0
+RU,Russia,Asia/Tomsk,7.0,7.0,7.0
+MN,Mongolia,Asia/Ulaanbaatar,8.0,8.0,8.0
+CN,China,Asia/Urumqi,6.0,6.0,6.0
+RU,Russia,Asia/Ust-Nera,10.0,10.0,10.0
+LA,Laos,Asia/Vientiane,7.0,7.0,7.0
+RU,Russia,Asia/Vladivostok,10.0,10.0,10.0
+RU,Russia,Asia/Yakutsk,9.0,9.0,9.0
+MM,Myanmar,Asia/Yangon,6.5,6.5,6.5
+RU,Russia,Asia/Yekaterinburg,5.0,5.0,5.0
+AM,Armenia,Asia/Yerevan,4.0,4.0,4.0
+PT,Portugal,Atlantic/Azores,-1.0,0.0,-1.0
+BM,Bermuda,Atlantic/Bermuda,-4.0,-3.0,-4.0
+ES,Spain,Atlantic/Canary,0.0,1.0,0.0
+CV,Cabo Verde,Atlantic/Cape_Verde,-1.0,-1.0,-1.0
+FO,Faroe Islands,Atlantic/Faroe,0.0,1.0,0.0
+PT,Portugal,Atlantic/Madeira,0.0,1.0,0.0
+IS,Iceland,Atlantic/Reykjavik,0.0,0.0,0.0
+GS,South Georgia and the South Sandwich Islands,Atlantic/South_Georgia,-2.0,-2.0,-2.0
+SH,Saint Helena,Atlantic/St_Helena,0.0,0.0,0.0
+FK,Falkland Islands,Atlantic/Stanley,-3.0,-3.0,-3.0
+AU,Australia,Australia/Adelaide,10.5,9.5,9.5
+AU,Australia,Australia/Brisbane,10.0,10.0,10.0
+AU,Australia,Australia/Broken_Hill,10.5,9.5,9.5
+AU,Australia,Australia/Darwin,9.5,9.5,9.5
+AU,Australia,Australia/Eucla,8.75,8.75,8.75
+AU,Australia,Australia/Hobart,11.0,10.0,10.0
+AU,Australia,Australia/Lindeman,10.0,10.0,10.0
+AU,Australia,Australia/Lord_Howe,11.0,10.5,10.5
+AU,Australia,Australia/Melbourne,11.0,10.0,10.0
+AU,Australia,Australia/Perth,8.0,8.0,8.0
+AU,Australia,Australia/Sydney,11.0,10.0,10.0
+NL,The Netherlands,Europe/Amsterdam,1.0,2.0,1.0
+AD,Andorra,Europe/Andorra,1.0,2.0,1.0
+RU,Russia,Europe/Astrakhan,4.0,4.0,4.0
+GR,Greece,Europe/Athens,2.0,3.0,2.0
+RS,Serbia,Europe/Belgrade,1.0,2.0,1.0
+DE,Germany,Europe/Berlin,1.0,2.0,1.0
+SK,Slovakia,Europe/Bratislava,1.0,2.0,1.0
+BE,Belgium,Europe/Brussels,1.0,2.0,1.0
+RO,Romania,Europe/Bucharest,2.0,3.0,2.0
+HU,Hungary,Europe/Budapest,1.0,2.0,1.0
+DE,Germany,Europe/Busingen,1.0,2.0,1.0
+MD,Moldova,Europe/Chisinau,2.0,3.0,2.0
+DK,Denmark,Europe/Copenhagen,1.0,2.0,1.0
+IE,Ireland,Europe/Dublin,0.0,1.0,0.0
+GI,Gibraltar,Europe/Gibraltar,1.0,2.0,1.0
+GG,Guernsey,Europe/Guernsey,0.0,1.0,0.0
+FI,Finland,Europe/Helsinki,2.0,3.0,2.0
+IM,Isle of Man,Europe/Isle_of_Man,0.0,1.0,0.0
+TR,Turkey,Europe/Istanbul,3.0,3.0,3.0
+JE,Jersey,Europe/Jersey,0.0,1.0,0.0
+RU,Russia,Europe/Kaliningrad,2.0,2.0,2.0
+RU,Russia,Europe/Kirov,3.0,3.0,3.0
+UA,Ukraine,Europe/Kyiv,2.0,3.0,2.0
+PT,Portugal,Europe/Lisbon,0.0,1.0,0.0
+SI,Slovenia,Europe/Ljubljana,1.0,2.0,1.0
+GB,United Kingdom,Europe/London,0.0,1.0,0.0
+LU,Luxembourg,Europe/Luxembourg,1.0,2.0,1.0
+ES,Spain,Europe/Madrid,1.0,2.0,1.0
+MT,Malta,Europe/Malta,1.0,2.0,1.0
+AX,Aland Islands,Europe/Mariehamn,2.0,3.0,2.0
+BY,Belarus,Europe/Minsk,3.0,3.0,3.0
+MC,Monaco,Europe/Monaco,1.0,2.0,1.0
+RU,Russia,Europe/Moscow,3.0,3.0,3.0
+NO,Norway,Europe/Oslo,1.0,2.0,1.0
+FR,France,Europe/Paris,1.0,2.0,1.0
+ME,Montenegro,Europe/Podgorica,1.0,2.0,1.0
+CZ,Czechia,Europe/Prague,1.0,2.0,1.0
+LV,Latvia,Europe/Riga,2.0,3.0,2.0
+IT,Italy,Europe/Rome,1.0,2.0,1.0
+RU,Russia,Europe/Samara,4.0,4.0,4.0
+SM,San Marino,Europe/San_Marino,1.0,2.0,1.0
+BA,Bosnia and Herzegovina,Europe/Sarajevo,1.0,2.0,1.0
+RU,Russia,Europe/Saratov,4.0,4.0,4.0
+UA,Ukraine,Europe/Simferopol,3.0,3.0,3.0
+MK,North Macedonia,Europe/Skopje,1.0,2.0,1.0
+BG,Bulgaria,Europe/Sofia,2.0,3.0,2.0
+SE,Sweden,Europe/Stockholm,1.0,2.0,1.0
+EE,Estonia,Europe/Tallinn,2.0,3.0,2.0
+AL,Albania,Europe/Tirane,1.0,2.0,1.0
+RU,Russia,Europe/Ulyanovsk,4.0,4.0,4.0
+LI,Liechtenstein,Europe/Vaduz,1.0,2.0,1.0
+VA,Vatican,Europe/Vatican,1.0,2.0,1.0
+AT,Austria,Europe/Vienna,1.0,2.0,1.0
+LT,Lithuania,Europe/Vilnius,2.0,3.0,2.0
+RU,Russia,Europe/Volgograd,3.0,3.0,3.0
+PL,Poland,Europe/Warsaw,1.0,2.0,1.0
+HR,Croatia,Europe/Zagreb,1.0,2.0,1.0
+CH,Switzerland,Europe/Zurich,1.0,2.0,1.0
+MG,Madagascar,Indian/Antananarivo,3.0,3.0,3.0
+IO,British Indian Ocean Territory,Indian/Chagos,6.0,6.0,6.0
+CX,Christmas Island,Indian/Christmas,7.0,7.0,7.0
+CC,Cocos Islands,Indian/Cocos,6.5,6.5,6.5
+KM,Comoros,Indian/Comoro,3.0,3.0,3.0
+TF,French Southern Territories,Indian/Kerguelen,5.0,5.0,5.0
+SC,Seychelles,Indian/Mahe,4.0,4.0,4.0
+MV,Maldives,Indian/Maldives,5.0,5.0,5.0
+MU,Mauritius,Indian/Mauritius,4.0,4.0,4.0
+YT,Mayotte,Indian/Mayotte,3.0,3.0,3.0
+RE,Reunion,Indian/Reunion,4.0,4.0,4.0
+WS,Samoa,Pacific/Apia,13.0,13.0,13.0
+NZ,New Zealand,Pacific/Auckland,13.0,12.0,12.0
+PG,Papua New Guinea,Pacific/Bougainville,11.0,11.0,11.0
+NZ,New Zealand,Pacific/Chatham,13.75,12.75,12.75
+FM,Micronesia,Pacific/Chuuk,10.0,10.0,10.0
+CL,Chile,Pacific/Easter,-5.0,-6.0,-6.0
+VU,Vanuatu,Pacific/Efate,11.0,11.0,11.0
+TK,Tokelau,Pacific/Fakaofo,13.0,13.0,13.0
+FJ,Fiji,Pacific/Fiji,12.0,12.0,12.0
+TV,Tuvalu,Pacific/Funafuti,12.0,12.0,12.0
+EC,Ecuador,Pacific/Galapagos,-6.0,-6.0,-6.0
+PF,French Polynesia,Pacific/Gambier,-9.0,-9.0,-9.0
+SB,Solomon Islands,Pacific/Guadalcanal,11.0,11.0,11.0
+GU,Guam,Pacific/Guam,10.0,10.0,10.0
+US,United States,Pacific/Honolulu,-10.0,-10.0,-10.0
+KI,Kiribati,Pacific/Kanton,13.0,13.0,13.0
+KI,Kiribati,Pacific/Kiritimati,14.0,14.0,14.0
+FM,Micronesia,Pacific/Kosrae,11.0,11.0,11.0
+MH,Marshall Islands,Pacific/Kwajalein,12.0,12.0,12.0
+MH,Marshall Islands,Pacific/Majuro,12.0,12.0,12.0
+PF,French Polynesia,Pacific/Marquesas,-9.5,-9.5,-9.5
+UM,United States Minor Outlying Islands,Pacific/Midway,-11.0,-11.0,-11.0
+NR,Nauru,Pacific/Nauru,12.0,12.0,12.0
+NU,Niue,Pacific/Niue,-11.0,-11.0,-11.0
+NF,Norfolk Island,Pacific/Norfolk,12.0,11.0,11.0
+NC,New Caledonia,Pacific/Noumea,11.0,11.0,11.0
+AS,American Samoa,Pacific/Pago_Pago,-11.0,-11.0,-11.0
+PW,Palau,Pacific/Palau,9.0,9.0,9.0
+PN,Pitcairn,Pacific/Pitcairn,-8.0,-8.0,-8.0
+FM,Micronesia,Pacific/Pohnpei,11.0,11.0,11.0
+PG,Papua New Guinea,Pacific/Port_Moresby,10.0,10.0,10.0
+CK,Cook Islands,Pacific/Rarotonga,-10.0,-10.0,-10.0
+MP,Northern Mariana Islands,Pacific/Saipan,10.0,10.0,10.0
+PF,French Polynesia,Pacific/Tahiti,-10.0,-10.0,-10.0
+KI,Kiribati,Pacific/Tarawa,12.0,12.0,12.0
+TO,Tonga,Pacific/Tongatapu,13.0,13.0,13.0
+UM,United States Minor Outlying Islands,Pacific/Wake,12.0,12.0,12.0
+WF,Wallis and Futuna,Pacific/Wallis,12.0,12.0,12.0

@@ -1,0 +1,31 @@
+[
+  {
+    "file": "countryInfo.txt",
+    "url": "https://download.geonames.org/export/dump/countryInfo.txt",
+    "retrieved": "2026-12-12",
+    "bytes": 32112,
+    "sha256": "79f8f59ea01cbb40438bf1856dd6c2ff201f03f8fc72d0530b2646aaf603ef04",
+    "last_modified": "Sat, 12 Dec 2026 02:52:23 GMT"
+  },
+  {
+    "file": "admin1CodesASCII.txt",
+    "url": "https://download.geonames.org/export/dump/admin1CodesASCII.txt",
+    "retrieved": "2026-12-12",
+    "bytes": 151571,
+    "sha256": "2e4867f5397acb056ea26377601b57af37cb4c81399770225018e9e439e91ad3"
+  },
+  {
+    "file": "timeZones.txt",
+    "url": "https://download.geonames.org/export/dump/timeZones.txt",
+    "retrieved": "2026-12-12",
+    "bytes": 13896,
+    "sha256": "efa95af085ea8a6d41f876c64649f6e38feda01b1e6f612d5765067f50114de2"
+  },
+  {
+    "file": "readme.txt",
+    "url": "https://download.geonames.org/export/dump/readme.txt",
+    "retrieved": "2026-12-12",
+    "bytes": 8843,
+    "sha256": "b1957379b6c1242c700c98ac9a8aa0a09f56c3c0a50ee72175527005f48ef2c5"
+  }
+]

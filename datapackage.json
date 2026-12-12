@@ -1,0 +1,367 @@
+{
+  "name": "geonames-countries",
+  "title": "Countries, Subdivisions and Time Zones (GeoNames)",
+  "status": "structured",
+  "description": "GeoNames' reference data for 252 countries and territories: codes, capital, area, population, currency, calling code, postal code format and validation pattern, languages and land neighbours; plus 3,865 first-level subdivisions (states, provinces, regions) and 418 time zones. China and Russia each border 14 countries; 87 have no land neighbour.",
+  "version": "2026.12.12",
+  "keywords": [
+    "country list with neighbours",
+    "postal code format by country",
+    "postal code regex",
+    "country languages list",
+    "first-level administrative divisions",
+    "states and provinces list",
+    "admin1 codes",
+    "country time zones",
+    "GeoNames countryInfo"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "GeoNames: \"This work is licensed under a Creative Commons Attribution 4.0 License\" (readme.txt of the GeoNames export). Credit: GeoNames, geonames.org.",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "GeoNames export: countryInfo.txt",
+      "path": "https://download.geonames.org/export/dump/countryInfo.txt"
+    },
+    {
+      "title": "GeoNames export: admin1CodesASCII.txt",
+      "path": "https://download.geonames.org/export/dump/admin1CodesASCII.txt"
+    },
+    {
+      "title": "GeoNames export: timeZones.txt",
+      "path": "https://download.geonames.org/export/dump/timeZones.txt"
+    },
+    {
+      "title": "GeoNames export readme",
+      "path": "https://download.geonames.org/export/dump/readme.txt"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-12"
+  },
+  "resources": [
+    {
+      "name": "countries",
+      "path": "data/countries.csv",
+      "title": "252 countries and territories with codes, postal formats, languages and neighbours",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "primaryKey": [
+          "iso2"
+        ],
+        "missingValues": [
+          ""
+        ],
+        "fields": [
+          {
+            "name": "iso2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 code (XK for Kosovo, a user-assigned code)."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code."
+          },
+          {
+            "name": "iso_numeric",
+            "type": "string",
+            "description": "ISO 3166-1 numeric code, with leading zeros."
+          },
+          {
+            "name": "fips",
+            "type": "string",
+            "description": "FIPS 10-4 code."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Country name in English as GeoNames gives it."
+          },
+          {
+            "name": "capital",
+            "type": "string",
+            "description": "Capital."
+          },
+          {
+            "name": "area_km2",
+            "type": "number",
+            "description": "Area in square kilometres."
+          },
+          {
+            "name": "population",
+            "type": "integer",
+            "description": "Population as GeoNames gives it (sources and years vary)."
+          },
+          {
+            "name": "continent",
+            "type": "string",
+            "description": "Continent code: AF Africa, AN Antarctica, AS Asia, EU Europe, NA North America, OC Oceania, SA South America.",
+            "constraints": {
+              "enum": [
+                "AF",
+                "AN",
+                "AS",
+                "EU",
+                "NA",
+                "OC",
+                "SA"
+              ]
+            }
+          },
+          {
+            "name": "tld",
+            "type": "string",
+            "description": "Internet country-code top-level domain."
+          },
+          {
+            "name": "currency_code",
+            "type": "string",
+            "description": "ISO 4217 currency code."
+          },
+          {
+            "name": "currency_name",
+            "type": "string",
+            "description": "Currency name."
+          },
+          {
+            "name": "phone_code",
+            "type": "string",
+            "description": "International calling code (without +)."
+          },
+          {
+            "name": "postal_code_format",
+            "type": "string",
+            "description": "Postal code format: # is a digit, @ a letter."
+          },
+          {
+            "name": "postal_code_regex",
+            "type": "string",
+            "description": "Regular expression GeoNames uses to validate postal codes."
+          },
+          {
+            "name": "languages",
+            "type": "string",
+            "description": "Languages spoken, as language tags (e.g. en-US, fr), most common first."
+          },
+          {
+            "name": "neighbours",
+            "type": "string",
+            "description": "ISO alpha-2 codes of countries sharing a land border, comma-separated."
+          },
+          {
+            "name": "neighbour_names",
+            "type": "string",
+            "description": "Names of those neighbours."
+          },
+          {
+            "name": "neighbour_count",
+            "type": "integer",
+            "description": "Number of land neighbours."
+          },
+          {
+            "name": "geonameid",
+            "type": "integer",
+            "description": "GeoNames feature id of the country."
+          },
+          {
+            "name": "equivalent_fips",
+            "type": "string",
+            "description": "FIPS code of an equivalent entity, where GeoNames gives one."
+          },
+          {
+            "name": "current",
+            "type": "boolean",
+            "description": "False for the two entries GeoNames keeps for countries that no longer exist: Serbia and Montenegro (CS) and the Netherlands Antilles (AN)."
+          }
+        ]
+      }
+    },
+    {
+      "name": "subdivisions",
+      "path": "data/subdivisions.csv",
+      "title": "3,865 first-level subdivisions (states, provinces, regions)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "primaryKey": [
+          "code"
+        ],
+        "missingValues": [
+          ""
+        ],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "GeoNames admin1 code: country code, a dot and the subdivision code (e.g. US.CA)."
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "ISO alpha-2 country code."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country name."
+          },
+          {
+            "name": "admin1_code",
+            "type": "string",
+            "description": "Subdivision code within the country. GeoNames uses ISO 3166-2 codes for some countries and FIPS or its own codes for others."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Subdivision name."
+          },
+          {
+            "name": "ascii_name",
+            "type": "string",
+            "description": "Name in plain ASCII."
+          },
+          {
+            "name": "geonameid",
+            "type": "integer",
+            "description": "GeoNames feature id."
+          }
+        ]
+      }
+    },
+    {
+      "name": "time-zones",
+      "path": "data/time-zones.csv",
+      "title": "418 IANA time zones by country, with offsets",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "primaryKey": [
+          "time_zone"
+        ],
+        "missingValues": [
+          ""
+        ],
+        "fields": [
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "ISO alpha-2 country code."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country name."
+          },
+          {
+            "name": "time_zone",
+            "type": "string",
+            "description": "IANA time zone id, e.g. Europe/London."
+          },
+          {
+            "name": "gmt_offset_jan",
+            "type": "number",
+            "description": "Offset from UTC in hours on 1 January 2026."
+          },
+          {
+            "name": "dst_offset_jul",
+            "type": "number",
+            "description": "Offset from UTC in hours on 1 July 2026 (with daylight saving time where used)."
+          },
+          {
+            "name": "raw_offset",
+            "type": "number",
+            "description": "Standard offset from UTC in hours, without daylight saving."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "most-neighbours",
+      "title": "China and Russia each border 14 countries; 87 countries and territories have no land neighbour",
+      "description": "Countries with eight or more land neighbours, from GeoNames.",
+      "resources": [
+        "countries"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "calculate": "toNumber(datum.neighbour_count)",
+            "as": "n"
+          },
+          {
+            "filter": "datum.current == 'true' && datum.n >= 8"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "bar",
+              "color": "#1d4ed8"
+            },
+            "encoding": {
+              "y": {
+                "field": "name",
+                "type": "nominal",
+                "sort": "-x",
+                "axis": {
+                  "title": null,
+                  "labelLimit": 260
+                }
+              },
+              "x": {
+                "field": "n",
+                "type": "quantitative",
+                "stack": null,
+                "axis": {
+                  "title": "Countries sharing a land border",
+                  "tickMinStep": 1
+                }
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 4
+            },
+            "encoding": {
+              "y": {
+                "field": "name",
+                "type": "nominal",
+                "sort": "-x"
+              },
+              "x": {
+                "field": "n",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "n",
+                "type": "quantitative"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
