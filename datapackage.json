@@ -2,7 +2,7 @@
   "name": "geonames-countries",
   "title": "Countries, Subdivisions and Time Zones (GeoNames)",
   "status": "structured",
-  "description": "GeoNames' reference data for 252 countries and territories: codes, capital, area, population, currency, calling code, postal code format and validation pattern, languages and land neighbours; plus 3,865 first-level subdivisions (states, provinces, regions) and 418 time zones. China and Russia each border 14 countries; 87 have no land neighbour.",
+  "description": "GeoNames' reference data for 252 countries and territories: codes, capital, area, population, currency, calling code, postal code format and validation pattern, languages and land neighbours; plus 3,865 first-level subdivisions (states, provinces, regions) and 418 time zones. GeoNames lists 14 land neighbours each for China and Russia, and none for 87 entries.",
   "version": "2026.12.12",
   "keywords": [
     "country list with neighbours",
@@ -69,12 +69,12 @@
           {
             "name": "iso3",
             "type": "string",
-            "description": "ISO 3166-1 alpha-3 code."
+            "description": "ISO 3166-1 alpha-3 code (XKX for Kosovo, user-assigned)."
           },
           {
             "name": "iso_numeric",
             "type": "string",
-            "description": "ISO 3166-1 numeric code, with leading zeros."
+            "description": "ISO 3166-1 numeric code, with leading zeros (0 for Kosovo, which has none)."
           },
           {
             "name": "fips",
@@ -135,7 +135,7 @@
           {
             "name": "phone_code",
             "type": "string",
-            "description": "International calling code (without +)."
+            "description": "International calling code as GeoNames gives it (text; usually digits, sometimes with + or several codes)."
           },
           {
             "name": "postal_code_format",
@@ -165,7 +165,7 @@
           {
             "name": "neighbour_count",
             "type": "integer",
-            "description": "Number of land neighbours."
+            "description": "Number of land neighbours GeoNames lists."
           },
           {
             "name": "geonameid",
@@ -283,7 +283,7 @@
           {
             "name": "raw_offset",
             "type": "number",
-            "description": "Standard offset from UTC in hours, without daylight saving."
+            "description": "Standard offset from UTC in hours, as GeoNames reports it (a few lag the IANA database)."
           }
         ]
       }
@@ -292,7 +292,7 @@
   "views": [
     {
       "name": "most-neighbours",
-      "title": "China and Russia each border 14 countries; 87 countries and territories have no land neighbour",
+      "title": "GeoNames lists 14 land neighbours each for China and Russia; 87 entries have none",
       "description": "Countries with eight or more land neighbours, from GeoNames.",
       "resources": [
         "countries"

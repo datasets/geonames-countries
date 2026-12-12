@@ -1,9 +1,9 @@
-Reference data for 252 countries and territories from GeoNames, the open geographical database: ISO and FIPS codes, capital, area, population, currency, calling code, the format of postal codes and a pattern to check them, languages spoken and the countries each one borders. China and Russia each border 14 countries; 87 countries and territories, mostly islands, have no land neighbour. Two more tables list the 3,865 first-level subdivisions (states, provinces, regions) and 418 time zones.
+Reference data for 252 countries and territories from GeoNames, the open geographical database: ISO and FIPS codes, capital, area, population, currency, calling code, the format of postal codes and a pattern to check them, languages spoken and the countries each one borders. GeoNames lists 14 land neighbours each for China and Russia, and none for 87 entries, mostly islands. Two more tables list the 3,865 first-level subdivisions (states, provinces, regions) and 418 time zones.
 
 ## What stands out
 
-- **Most neighbours.** China and Russia border 14 countries each, Brazil 10, and Germany, Serbia and the Democratic Republic of the Congo 9.
-- **Postal codes.** 200 of the 250 current countries and territories have a postal code format. The UK's is the most complicated: six patterns plus the special code GIR 0AA.
+- **Most neighbours.** GeoNames lists 14 land neighbours each for China and Russia, 10 for Brazil, and 9 for Germany, Serbia (including Kosovo) and the Democratic Republic of the Congo.
+- **Postal codes.** 200 of the 250 current countries and territories have a postal code format. The UK (and Jersey, Guernsey and the Isle of Man) allow six patterns plus the special code GIR 0AA.
 - **Subdivisions.** Slovenia has the most first-level subdivisions (212 municipalities), then Russia (83) and Turkey (81).
 - **Time zones.** The United States has 29 time-zone ids (IANA names such as America/Chicago), Russia 26 and Canada 23. Several ids can share one offset.
 
@@ -19,7 +19,8 @@ For ISO codes alone, with many more name forms and organisation codes, see DataH
 
 - **Populations and areas are GeoNames' figures**, updated irregularly from various sources; use national statistics or the UN for analysis.
 - **Subdivision codes are not all ISO 3166-2.** GeoNames uses ISO codes for some countries and FIPS or its own codes for others.
-- **Borders and names follow GeoNames**, which lists Kosovo, Western Sahara, Taiwan and the Palestinian Territory as separate entries. That is not a statement on their status.
+- **Borders and names follow GeoNames**, which lists Kosovo, Western Sahara, Taiwan and the Palestinian Territory as separate entries; that is not a statement on their status. Its neighbour lists are not a verified border register: Greenland, for example, has none, although it shares a land border with Canada on Hans Island.
+- **Some fields are as GeoNames gives them, untidy or out of date.** Calling codes are text (some with + or several codes); Kosovo's ISO codes are the user-assigned XK and XKX (numeric 0); a few time-zone offsets lag the IANA database (Windhoek's standard offset shows +1, IANA gives +2).
 
 ## Source and licence
 
