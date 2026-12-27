@@ -292,8 +292,8 @@
   "views": [
     {
       "name": "most-neighbours",
-      "title": "GeoNames lists 14 land neighbours each for China and Russia; 87 entries have none",
-      "description": "Countries with eight or more land neighbours, from GeoNames.",
+      "title": "China and Russia each border 14 countries, more than anyone else",
+      "description": "Countries with eight or more land neighbours, from GeoNames. 87 countries and territories have none.",
       "resources": [
         "countries"
       ],
@@ -309,17 +309,21 @@
           },
           {
             "filter": "datum.current == 'true' && datum.n >= 8"
+          },
+          {
+            "calculate": "datum.name == 'Democratic Republic of the Congo' ? 'DR Congo' : datum.name",
+            "as": "label"
           }
         ],
         "layer": [
           {
             "mark": {
               "type": "bar",
-              "color": "#1d4ed8"
+              "color": "#111827"
             },
             "encoding": {
               "y": {
-                "field": "name",
+                "field": "label",
                 "type": "nominal",
                 "sort": "-x",
                 "axis": {
@@ -331,10 +335,7 @@
                 "field": "n",
                 "type": "quantitative",
                 "stack": null,
-                "axis": {
-                  "title": "Countries sharing a land border",
-                  "tickMinStep": 1
-                }
+                "axis": null
               }
             }
           },
@@ -346,7 +347,7 @@
             },
             "encoding": {
               "y": {
-                "field": "name",
+                "field": "label",
                 "type": "nominal",
                 "sort": "-x"
               },
