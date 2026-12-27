@@ -2,7 +2,7 @@
   "name": "geonames-countries",
   "title": "Countries, Subdivisions and Time Zones (GeoNames)",
   "status": "structured",
-  "description": "Cuba has just one land neighbour: the United States. GeoNames' reference data for 252 countries and territories: codes, capital, area, population, currency, calling code, postal code format and validation pattern, languages and land neighbours; plus 3,865 first-level subdivisions (states, provinces, regions) and 418 time zones. GeoNames lists 14 land neighbours each for China and Russia, and none for 87 entries.",
+  "description": "Cuba has just one land neighbour: the United States, at Guantánamo Bay. GeoNames' reference data for 252 countries and territories: codes, capital, area, population, currency, calling code, postal code format and validation pattern, languages and land neighbours; plus 3,865 first-level subdivisions (states, provinces, regions) and 418 time zones. GeoNames lists 14 land neighbours each for China and Russia, and none for 87 entries.",
   "version": "2026.12.12",
   "keywords": [
     "country list with neighbours",

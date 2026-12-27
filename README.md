@@ -1,4 +1,4 @@
-Cuba has just one land neighbour: the United States. Reference data for 252 countries and territories from GeoNames, the open geographical database: ISO and FIPS codes, capital, area, population, currency, calling code, the format of postal codes and a pattern to check them, languages spoken and the countries each one borders. GeoNames lists 14 land neighbours each for China and Russia, and none for 87 entries, mostly islands. Two more tables list the 3,865 first-level subdivisions (states, provinces, regions) and 418 time zones.
+Cuba has just one land neighbour: the United States, at Guantánamo Bay. Reference data for 252 countries and territories from GeoNames, the open geographical database: ISO and FIPS codes, capital, area, population, currency, calling code, the format of postal codes and a pattern to check them, languages spoken and the countries each one borders. GeoNames lists 14 land neighbours each for China and Russia, and none for 87 entries, mostly islands. Two more tables list the 3,865 first-level subdivisions (states, provinces, regions) and 418 time zones.
 
 ## What stands out
 
